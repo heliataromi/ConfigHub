@@ -1,0 +1,16 @@
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:0?type=tcp#🐣🏁%20Last%20update:%20📅1405/09/14%20🕒21:55
+ss://YWVzLTI1Ni1nY206cXBvd2lfdmlwX3R1bm5lbF8yMDI2X3NlY3VyZQ==@211.233.33.228:8388#%F0%9F%87%B0%F0%9F%87%B7+KR+-+%5Bgithub.com%2Facymz%5D
+ss://YWVzLTI1Ni1jZmI6MTIzNCFAIyQ=@49.254.204.134:1774#%F0%9F%87%B0%F0%9F%87%B7+KR+-+%5Bgithub.com%2Fiampedii%5D
+ss://YWVzLTI1Ni1jZmI6MTIzNCFAIyQ=@49.254.204.133:1774#%F0%9F%87%B0%F0%9F%87%B7+KR+-+%5Bgithub.com%2Fiampedii%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMjI0Mg@glance.asuscomm.com:10099#%F0%9F%87%B0%F0%9F%87%B7+KR+-+%5Bgithub.com%2Fbarry-far%5D
+ss://YWVzLTI1Ni1jZmI6cXdlclJFV1FAQEAyMjEuMTUwLjEwOS44MTo0Mjk3OA==#%F0%9F%87%B0%F0%9F%87%B7+KR+-+%5Bgithub.com%2FMhdiTaheri%5D
+ss://YWVzLTI1Ni1nY206YWM5YzBhN2I@211.174.113.172:49642#%F0%9F%87%B0%F0%9F%87%B7+KR+-+%5Bgithub.com%2Fyoufoundamin%5D
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@13.124.59.246:443?insecure=1&sni=www.bing.com#%F0%9F%87%B0%F0%9F%87%B7%20KR%20-%20%5Bgithub.com/acymz%5D
+hysteria2://LYJ3SvPxkqdHy1HvgeJcPfFU@kd1.kr.fastline0927.com:443?insecure=1&sni=kd1.kr.fastline0927.com#%F0%9F%87%B0%F0%9F%87%B7%20KR%20-%20%5Bgithub.com/acymz%5D
+vless://3904fbb9-6981-4269-9ee3-a05ca187f964@kd1.kr.fastline0927.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=erp.earsheen.com&fp=chrome&pbk=Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U&sid=0a8811f9c2090394&type=tcp&headerType=none#%F0%9F%87%B0%F0%9F%87%B7%20KR%20-%20%5Bgithub.com/free18%5D
+vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?security=none&type=ws&path=%2F&sni=152.69.226.63#%F0%9F%87%B0%F0%9F%87%B7%20KR%20-%20%5Bgithub.com/iampedii%5D
+vless://319d5ffb-57e8-4bbd-ac0c-5d55d0c253de@47.80.19.173:2053?security=reality&type=tcp&sni=gateway.icloud.com&fp=chrome&flow=xtls-rprx-vision&sid=3c4041d3&pbk=DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms&encryption=none#%F0%9F%87%B0%F0%9F%87%B7%20KR%20-%20%5Bgithub.com/iampedii%5D
+vless://4778eb4d-21e3-4c19-96e5-75c838ca5921@107.149.126.23:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.52pk.com&fp=chrome&pbk=e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU&sid=bd4d01addd9e9d51&type=tcp&headerType=none#%F0%9F%87%B0%F0%9F%87%B7%20KR%20-%20%5Bgithub.com/free18%5D
+vless://3904fbb9-6981-4269-9ee3-a05ca187f964@kd1.kr.fastline0927.com:443?allowInsecure=1&sni=erp.earsheen.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%B0%F0%9F%87%B7%20KR%20-%20%5Bgithub.com/acymz%5D
+vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?type=ws&path=/#%F0%9F%87%B0%F0%9F%87%B7%20KR%20-%20%5Bgithub.com/acymz%5D
+trojan://UX82473651@43.201.100.203:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=optimum-snapper.rooster465.autos#%F0%9F%87%B0%F0%9F%87%B7%20KR%20-%20%5Bgithub.com/youfoundamin%5D

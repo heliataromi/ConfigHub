@@ -1,0 +1,5 @@
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:0?type=tcp#🐣🏁%20Last%20update:%20📅1405/09/14%20🕒21:55
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#%F0%9F%87%BA%F0%9F%87%A6+UA+-+%5Bt.me%2Ficv2ray%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpNeDZEenRRcVpiN2ozNEZkV2pFUg@37.19.218.197:8389#%F0%9F%87%BA%F0%9F%87%A6+UA+-+%5Bgithub.com%2Fyoufoundamin%5D
+ss://YWVzLTI1Ni1nY206Z3F0d0d1OWJWcmVKcUwzRlRIU1ZLR3p5@156.146.50.102:50695#%F0%9F%87%BA%F0%9F%87%A6+UA+-+%5Bgithub.com%2Fyoufoundamin%5D
+vless://ffc679d5-0e8a-4012-ae5c-e87217be7951@rf48fa91bc0989549c5.welzora.ir:16400?security=reality&alpn=h2%2Chttp%2F1.1&encryption=none&pbk=ihxbXRaDi8sm0HoDD9-4s27ZCr9VcH_mYKInU1IL4z0&host=support-shield.nvidia.it&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.hexogate.net&sid=4929945ae38b7ded#%F0%9F%87%BA%F0%9F%87%A6%20UA%20-%20%5Bt.me/MiyanBorNet%5D
