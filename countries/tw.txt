@@ -1,0 +1,8 @@
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:0?type=tcp#🐣🏁%20Last%20update:%20📅1405/09/21%20🕒07:00
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@zhilegelian444.bpca2026.top:443?security=tls&sni=zhilegelian444.bpca2026.top#%F0%9F%87%B9%F0%9F%87%BC%20TW%20-%20%5Bt.me/filembad%5D
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@zhilegelian444.bpca2026.top:443?allowInsecure=1&sni=zhilegelian444.bpca2026.top#%F0%9F%87%B9%F0%9F%87%BC%20TW%20-%20%5Bgithub.com/acymz%5D
+ss://YWVzLTI1Ni1nY206eHBRd3lWNFc1RmRBNk5NQU5KSng3M1VT@2.58.241.45:38033#%F0%9F%87%B9%F0%9F%87%BC+TW+-+%5Bgithub.com%2Fyoufoundamin%5D
+ss://YWVzLTI1Ni1nY206OG42cHdBY3JydjJwajZ0RlkycDNUYlE2@2.58.242.43:33992#%F0%9F%87%B9%F0%9F%87%BC+TW+-+%5Bgithub.com%2Fyoufoundamin%5D
+ss://YWVzLTI1Ni1nY206OG42cHdBY3JydjJwajZ0RlkycDNUYlE2@2.58.242.157:33992#%F0%9F%87%B9%F0%9F%87%BC+TW+-+%5Bgithub.com%2Fyoufoundamin%5D
+vless://36edddde-95f7-4f30-966e-6c19c737ef55@free.fugui.lol:47396?sni=swdist.apple.com&flow=xtls-rprx-vision-udp443&fp=ios&security=tls#%F0%9F%87%B9%F0%9F%87%BC%20TW%20-%20%5Bgithub.com/acymz%5D
+vless://ead3595f-4020-4e76-a3ec-c248e1a2f2f7@free.fugui.lol:47396?allowInsecure=0&sni=swdist.apple.com&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#%F0%9F%87%B9%F0%9F%87%BC%20TW%20-%20%5Bgithub.com/acymz%5D
