@@ -1,0 +1,6 @@
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:0?type=tcp#🐣🏁%20Last%20update:%20📅1405/09/28%20🕒21:50
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.7:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#%F0%9F%87%A6%F0%9F%87%B7%20AR%20-%20%5Bgithub.com/acymz%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.18:19999#%F0%9F%87%A6%F0%9F%87%B7+AR+-+%5Bt.me%2Ffilembad%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.40.166.9:19999?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad#%F0%9F%87%A6%F0%9F%87%B7+AR+-+%5Bgithub.com%2FF0rc3Run%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.40.166.9:19999#%F0%9F%87%A6%F0%9F%87%B7+AR+-+%5Bt.me%2Ffilembad%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.22.83.129:19999#%F0%9F%87%A6%F0%9F%87%B7+AR+-+%5Bgithub.com%2FF0rc3Run%5D

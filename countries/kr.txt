@@ -1,0 +1,12 @@
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:0?type=tcp#🐣🏁%20Last%20update:%20📅1405/09/28%20🕒21:50
+trojan://UX82473651@43.201.100.203:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=optimum-snapper.rooster465.autos#%F0%9F%87%B0%F0%9F%87%B7%20KR%20-%20%5Bgithub.com/youfoundamin%5D
+vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?type=ws&path=/#%F0%9F%87%B0%F0%9F%87%B7%20KR%20-%20%5Bgithub.com/acymz%5D
+vless://9be9e1e4-d1fc-4423-b22d-cd07a4381acb@123.111.169.70:443?encryption=none&security=tls&sni=cj1-e06.pages.dev&fp=chrome&type=ws&host=cj1-e06.pages.dev&path=%2F#%F0%9F%87%B0%F0%9F%87%B7%20KR%20-%20%5Bgithub.com/free18%5D
+vless://91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7@8.220.198.29:443?security=reality&type=tcp&sni=www.cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=ad9e6079&pbk=8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4&encryption=none#%F0%9F%87%B0%F0%9F%87%B7%20KR%20-%20%5Bgithub.com/iampedii%5D
+vless://319d5ffb-57e8-4bbd-ac0c-5d55d0c253de@47.80.19.173:2053?security=reality&type=tcp&sni=gateway.icloud.com&fp=chrome&flow=xtls-rprx-vision&sid=3c4041d3&pbk=DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms&encryption=none#%F0%9F%87%B0%F0%9F%87%B7%20KR%20-%20%5Bgithub.com/iampedii%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@141.164.34.105:19999#%F0%9F%87%B0%F0%9F%87%B7+KR+-+%5Bgithub.com%2FF0rc3Run%5D
+ss://YWVzLTI1Ni1jZmI6cXdlclJFV1FAQEAyMjEuMTUwLjEwOS44MTo0Mjk3OA==#%F0%9F%87%B0%F0%9F%87%B7+KR+-+%5Bgithub.com%2FMhdiTaheri%5D
+ss://YWVzLTI1Ni1nY206YWM5YzBhN2I@211.174.113.172:49642#%F0%9F%87%B0%F0%9F%87%B7+KR+-+%5Bgithub.com%2Fyoufoundamin%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMjI0Mg==@115.161.136.145:10099#%F0%9F%87%B0%F0%9F%87%B7+KR+-+%5Bgithub.com%2Facymz%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.247.233.85:19999#%F0%9F%87%B0%F0%9F%87%B7+KR+-+%5Bgithub.com%2Fiampedii%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@141.164.37.134:19999#%F0%9F%87%B0%F0%9F%87%B7+KR+-+%5Bgithub.com%2Fiampedii%5D

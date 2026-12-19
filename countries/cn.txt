@@ -1,0 +1,7 @@
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:0?type=tcp#🐣🏁%20Last%20update:%20📅1405/09/28%20🕒21:50
+trojan://0255972f1b5cc33c6f87fbc561085684@tyy129.magiclampcloud.com:59443?type=tcp#%F0%9F%87%A8%F0%9F%87%B3%20CN%20-%20%5Bt.me/persianvpnhub%5D
+trojan://23516889fd0914ecce15d80d60365c09@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#%F0%9F%87%A8%F0%9F%87%B3%20CN%20-%20%5Bt.me/SOSkeyNET%5D
+trojan://1c8c770339adb746416981873a96c423@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#%F0%9F%87%A8%F0%9F%87%B3%20CN%20-%20%5Bt.me/SOSkeyNET%5D
+trojan://35d0b407d742f02e3aceaa9c28f60e15@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#%F0%9F%87%A8%F0%9F%87%B3%20CN%20-%20%5Bt.me/SOSkeyNET%5D
+trojan://2fa9fbc5087f5905380fcac2479e2156@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#%F0%9F%87%A8%F0%9F%87%B3%20CN%20-%20%5Bt.me/SOSkeyNET%5D
+trojan://002023c45d18bca3eba2757bb683309a@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn#%F0%9F%87%A8%F0%9F%87%B3%20CN%20-%20%5Bt.me/SOSkeyNET%5D
