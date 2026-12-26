@@ -1,0 +1,16 @@
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:0?type=tcp#🐣🏁%20Last%20update:%20📅1405/10/05%20🕒17:16
+trojan://humanity@131.196.254.151:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&fm=tlshello-0-len&insecure=0&host=www.pleadcourt.org&fp=unsafe&type=ws&allowInsecure=0&sni=www.pleadcourt.org#%F0%9F%87%B2%F0%9F%87%BD%20MX%20-%20%5Bgithub.com/youfoundamin%5D
+trojan://humanity@131.196.254.151:443?path=%2Fassignment&security=tls&fm=tlshello-0-len&insecure=0&host=www.volumerOot.coM.&fp=unsafe&type=ws&allowInsecure=0&sni=wWw.Volumeroot.cOm.#%F0%9F%87%B2%F0%9F%87%BD%20MX%20-%20%5Bgithub.com/youfoundamin%5D
+trojan://humanity@131.196.254.151:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&fm=tlshello-0-len&insecure=0&host=www.volumeroot.com&fp=unsafe&type=ws&allowInsecure=0&sni=www.volumeroot.com#%F0%9F%87%B2%F0%9F%87%BD%20MX%20-%20%5Bgithub.com/youfoundamin%5D
+trojan://humanity@131.196.254.151:443?path=%2Fassignment&security=tls&fm=tlshello-0-len&insecure=0&host=www.volumeroot.com&fp=unsafe&type=ws&allowInsecure=0&sni=www.volumeroot.com#%F0%9F%87%B2%F0%9F%87%BD%20MX%20-%20%5Bgithub.com/youfoundamin%5D
+trojan://humanity@131.196.254.151:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&fm=tlshello-0-len&insecure=0&host=www.volumerOot.coM.&fp=unsafe&type=ws&allowInsecure=0&sni=wWw.Volumeroot.cOm.#%F0%9F%87%B2%F0%9F%87%BD%20MX%20-%20%5Bgithub.com/youfoundamin%5D
+socks://VUJYaWNoMEs6VnZVQUZpMkU=@72.57.228.87:62000#%F0%9F%87%B2%F0%9F%87%BD%20MX%20-%20%5Bt.me/SOSkeyNET%5D
+socks://VUJYaWNoMEs6VnZVQUZpMkU@72.57.228.87:62000#%F0%9F%87%B2%F0%9F%87%BD%20MX%20-%20%5Bt.me/irconfiig%5D
+socks://dXNlckxSZ0s6S3NQQXhaR24@94.194.166.52:42000#%F0%9F%87%B2%F0%9F%87%BD%20MX%20-%20%5Bt.me/irconfiig%5D
+socks://VUJYaWNoMEs6VnZVQUZpMkU=@72.57.228.30:62000#%F0%9F%87%B2%F0%9F%87%BD%20MX%20-%20%5Bt.me/SOSkeyNET%5D
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.20.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%B2%F0%9F%87%BD%20MX%20-%20%5Bgithub.com/iampedii%5D
+vless://b1c31d36-c6b5-414b-88d2-9e24e7bfcca3@131.196.252.66:443?&security=tls&fp=chrome&sni=www.nihaoyun.top&type=ws&headerType=none&host=www.nihaoyun.top&path=%2F#%F0%9F%87%B2%F0%9F%87%BD%20MX%20-%20%5Bgithub.com/ShadowException%5D
+vless://b1c31d36-c6b5-414b-88d2-9e24e7bfcca3@131.196.252.97:443?&security=tls&fp=chrome&sni=www.nihaoyun.top&type=ws&headerType=none&host=www.nihaoyun.top&path=%2F#%F0%9F%87%B2%F0%9F%87%BD%20MX%20-%20%5Bgithub.com/ShadowException%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.20.27:19999#%F0%9F%87%B2%F0%9F%87%BD+MX+-+%5Bgithub.com%2Facymz%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.20.18:19999#%F0%9F%87%B2%F0%9F%87%BD+MX+-+%5Bgithub.com%2Fiampedii%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.20.9:19999#%F0%9F%87%B2%F0%9F%87%BD+MX+-+%5Bgithub.com%2Fiampedii%5D

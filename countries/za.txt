@@ -1,0 +1,13 @@
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:0?type=tcp#🐣🏁%20Last%20update:%20📅1405/10/05%20🕒17:16
+vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform113.golnamakcert.top:80?security=none&type=ws&path=%2Fplatform113&host=%5B#%F0%9F%87%BF%F0%9F%87%A6%20ZA%20-%20%5Bgithub.com/iampedii%5D
+vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform115.golnamakcert.top:80?security=none&type=ws&path=%2Fplatform115&host=platform115.halalkhor.info#%F0%9F%87%BF%F0%9F%87%A6%20ZA%20-%20%5Bgithub.com/iampedii%5D
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@129.232.175.90:8443?security=reality&type=tcp&sni=adfstat.yandex.ru&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%BF%F0%9F%87%A6%20ZA%20-%20%5Bgithub.com/iampedii%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.217.207.18:19999#%F0%9F%87%BF%F0%9F%87%A6+ZA+-+%5Bgithub.com%2Fiampedii%5D
+ss://YWVzLTI1Ni1nY206Q1RLOEdYRlFnS1lRRXJyZ2hQSmZaNnRr@102.165.47.134:47121#%F0%9F%87%BF%F0%9F%87%A6+ZA+-+%5Bgithub.com%2Fyoufoundamin%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowSnRDZmpQSUhuTEN6RGlh@20.164.205.35:443#%F0%9F%87%BF%F0%9F%87%A6+ZA+-+%5Bgithub.com%2Fbarry-far%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#%F0%9F%87%BF%F0%9F%87%A6+ZA+-+%5Bgithub.com%2Fbarry-far%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQYWhmclg5dGV3MlJoWjlJ@40.123.249.37:443#%F0%9F%87%BF%F0%9F%87%A6+ZA+-+%5Bgithub.com%2Fbarry-far%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpWTEdWcEs5bnBLYUZxQkxIY251OQ@102.165.20.38:8389#%F0%9F%87%BF%F0%9F%87%A6+ZA+-+%5Bgithub.com%2Fyoufoundamin%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozYU45WFV3aHZxMXVqbHNP@4.221.224.246:443#%F0%9F%87%BF%F0%9F%87%A6+ZA+-+%5Bgithub.com%2Fbarry-far%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMWTk0Q0w4SG91VXdFUEYz@4.168.234.5:443#%F0%9F%87%BF%F0%9F%87%A6+ZA+-+%5Bgithub.com%2Fbarry-far%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpVYmt5ckt2T3RmU2QyeFFi@20.164.220.189:443#%F0%9F%87%BF%F0%9F%87%A6+ZA+-+%5Bgithub.com%2Fbarry-far%5D

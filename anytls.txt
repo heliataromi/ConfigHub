@@ -1,0 +1,2 @@
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:0?type=tcp#🐣🏁%20Last%20update:%20📅1405/10/05%20🕒17:16
+anytls://01a2471c-8430-7592-81d4-f7ae9bfa2a00@209.141.54.235:443/?insecure=1&sni=us010.fjolskylduoryggisverndar.com#%F0%9F%87%BA%F0%9F%87%B8%20US%20-%20%5Bt.me/oneclickvpnkeys%5D

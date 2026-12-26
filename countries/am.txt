@@ -1,0 +1,2 @@
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:0?type=tcp#🐣🏁%20Last%20update:%20📅1405/10/05%20🕒17:16
+vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?sni=es1.efv.me&fp=chrome&security=tls#%F0%9F%87%A6%F0%9F%87%B2%20AM%20-%20%5Bgithub.com/acymz%5D

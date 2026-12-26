@@ -1,0 +1,10 @@
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:0?type=tcp#🐣🏁%20Last%20update:%20📅1405/10/05%20🕒17:16
+socks5://ks8783236c597:-D3s0GRfhYcd9Z4vaBy04ina@87.83.236.186:62000#%F0%9F%87%B9%F0%9F%87%AD%20TH%20-%20%5Bgithub.com/acymz%5D
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.49.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%B9%F0%9F%87%AD%20TH%20-%20%5Bgithub.com/iampedii%5D
+vless://3c52e091-6714-4915-949f-2149fe69951b@103.86.49.57:80?path=%2Fws&security=none&encryption=none&host=aIs.SpEeDtEsT.nEt&type=ws#%F0%9F%87%B9%F0%9F%87%AD%20TH%20-%20%5Bgithub.com/youfoundamin%5D
+vless://3c52e091-6714-4915-949f-2149fe69951b@103.86.49.57:80?path=%2Fws&security=&encryption=none&host=aIs.SpEeDtEsT.nEt&type=ws#%F0%9F%87%B9%F0%9F%87%AD%20TH%20-%20%5Bgithub.com/youfoundamin%5D
+vless://64f1b1f0-6544-41c0-9ebf-c57997383b63@119.59.98.52:443?allowInsecure=0&sni=www.cloudflare.com&fp=chrome&security=tls#%F0%9F%87%B9%F0%9F%87%AD%20TH%20-%20%5Bgithub.com/acymz%5D
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.49.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%B9%F0%9F%87%AD%20TH%20-%20%5Bgithub.com/iampedii%5D
+ss://YWVzLTI1Ni1nY206c3hhakNUd3JsSzB6bCt6bUhwWDBwMGpYSWZhdG56bEx6V2xTUTk1MEwxYz0@103.107.52.106:52351#%F0%9F%87%B9%F0%9F%87%AD+TH+-+%5Bgithub.com%2Fyoufoundamin%5D
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@43.254.132.220:989#%F0%9F%87%B9%F0%9F%87%AD+TH+-+%5Bgithub.com%2Fyoufoundamin%5D
+ss://YWVzLTI1Ni1nY206Q1RLOEdYRlFnS1lRRXJyZ2hQSmZaNnRr@27.131.164.85:47121#%F0%9F%87%B9%F0%9F%87%AD+TH+-+%5Bgithub.com%2Fyoufoundamin%5D
