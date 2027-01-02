@@ -1,0 +1,2 @@
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:0?type=tcp#🐣🏁%20Last%20update:%20📅1405/10/12%20🕒16:28
+anytls://1e5a05fa-fe16-4651-aaa3-afc73cf1abc5@192.3.64.202:39099/?insecure=1#%F0%9F%87%BA%F0%9F%87%B8%20US%20-%20%5Bt.me/oneclickvpnkeys%5D

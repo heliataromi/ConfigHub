@@ -1,0 +1,9 @@
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:0?type=tcp#🐣🏁%20Last%20update:%20📅1405/10/12%20🕒16:28
+vless://6fd67056-b936-4e7c-bf43-fc4b69c965d8@ercefigyhlynzpzaax.ffssslsonline.buzz:443?security=reality&type=tcp&sni=fastcdn.hoyoverse.com&fp=ios&flow=xtls-rprx-vision&sid=586d97f1697041&pbk=zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg&encryption=none#%F0%9F%87%B9%F0%9F%87%BC%20TW%20-%20%5Bgithub.com/iampedii%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@136.176.200.18:19999#%F0%9F%87%B9%F0%9F%87%BC+TW+-+%5Bgithub.com%2FF0rc3Run%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0MjkwNTc0NjIzOTU@35.221.149.53:30354#%F0%9F%87%B9%F0%9F%87%BC+TW+-+%5Bgithub.com%2Fbarry-far%5D
+ss://YWVzLTI1Ni1nY206eHBRd3lWNFc1RmRBNk5NQU5KSng3M1VT@2.58.241.45:38033#%F0%9F%87%B9%F0%9F%87%BC+TW+-+%5Bgithub.com%2Fyoufoundamin%5D
+ss://YWVzLTI1Ni1nY206OG42cHdBY3JydjJwajZ0RlkycDNUYlE2@2.58.242.157:33992#%F0%9F%87%B9%F0%9F%87%BC+TW+-+%5Bgithub.com%2Fyoufoundamin%5D
+ss://YWVzLTI1Ni1nY206OG42cHdBY3JydjJwajZ0RlkycDNUYlE2@2.58.242.43:33992#%F0%9F%87%B9%F0%9F%87%BC+TW+-+%5Bgithub.com%2Fyoufoundamin%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@136.176.200.9:19999#%F0%9F%87%B9%F0%9F%87%BC+TW+-+%5Bgithub.com%2FF0rc3Run%5D
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.net.ua:8443?sni=official.taipeicitygovernment.net.ua&allowInsecure=1#%F0%9F%87%B9%F0%9F%87%BC%20TW%20-%20%5Bt.me/v2ray_dalghak%5D

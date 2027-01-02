@@ -1,0 +1,2 @@
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:0?type=tcp#🐣🏁%20Last%20update:%20📅1405/10/12%20🕒16:28
+vless://61bbdd12-1ae7-42ad-9d76-b243c31e8516@45.135.235.1:443?sni=permskiykray.click&type=ws&host=permskiykray.click&path=/fp=chrome&security=tls#%F0%9F%87%A7%F0%9F%87%BF%20BZ%20-%20%5Bgithub.com/acymz%5D
